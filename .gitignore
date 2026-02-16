@@ -1,0 +1,20 @@
+# Ignore model weights
+*.safetensors
+*.pt
+*.bin
+
+# Tokenizer files
+tokenizer.json
+tokenizer_config.json
+config.json
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+
+
+# Byte-compiled / Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
